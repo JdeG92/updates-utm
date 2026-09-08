@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updatedAt": "2026-08-20",
+  "version": 18,
+  "updatedAt": "2026-09-08",
   "campaigns": [
     "00_CAMPAIGN_NAME",
     "aflossingsvrije_hypotheek",
@@ -62,6 +62,7 @@
     "onderhoud",
     "onderhoud_herfst",
     "open_huizen_dag",
+    "prinsjesdag",
     "schoorsteen",
     "spoedklusservice",
     "test",
