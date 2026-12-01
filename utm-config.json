@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "updatedAt": "2026-12-01",
   "campaigns": [
     "00_CAMPAIGN_NAME",
@@ -92,6 +92,7 @@
     "organic_social",
     "paid_audio",
     "paid_display",
+    "paid_llm",
     "paid_native",
     "paid_search",
     "paid_social",
@@ -218,6 +219,13 @@
       "funda",
       "ichoosr",
       "trustpilot"
+    ],
+    "paid_llm": [
+      "chatgpt",
+      "claude",
+      "copilot",
+      "gemini",
+      "perplexity"
     ]
   },
   "sourceCodes": {
@@ -245,6 +253,9 @@
     "apto",
     "azerion",
     "branddeli",
+    "chatgpt",
+    "claude",
+    "copilot",
     "dpg",
     "ebook",
     "eerlijkbieden",
@@ -252,6 +263,7 @@
     "email",
     "facebook",
     "fanstr",
+    "gemini",
     "indebuurt",
     "instagram",
     "linkedin",
@@ -261,6 +273,7 @@
     "mjourney",
     "npo",
     "nu.nl",
+    "perplexity",
     "persgroep",
     "rtl",
     "sanoma",
